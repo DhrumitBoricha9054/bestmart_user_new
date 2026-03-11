@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/harmis/fvm/versions/3.22.0/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/harmis/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/harmis/ShivaniSavsani/Flutter/Project/bestmart-activeecommerce_2023/android/app/.cxx/RelWithDebInfo/2g615c40/armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/harmis/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/harmis/ShivaniSavsani/Flutter/Project/bestmart-activeecommerce_2023/android/app/.cxx/RelWithDebInfo/2g615c40/armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

@@ -1,0 +1,138 @@
+//buildscript {
+//    ext.kotlin_version = '1.9.0'
+//    repositories {
+//        google()
+//        mavenCentral()
+//        maven {
+//            url "https://phonepe.mycloudrepo.io/public/repositories/phonepe-intentsdk-android"
+//        }
+//    }
+//
+//    dependencies {
+//        classpath 'com.android.tools.build:gradle:7.4.2'
+//        classpath 'com.google.gms:google-services:4.3.15'  // Google Services plugin
+//        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+//    }
+//}
+
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        maven {
+            url "https://phonepe.mycloudrepo.io/public/repositories/phonepe-intentsdk-android"
+        }
+    }
+    
+    // Global dependency resolution strategy to ensure Material library is available
+    configurations.all {
+        resolutionStrategy {
+            force 'com.google.android.material:material:1.12.0'
+        }
+    }
+}
+
+rootProject.buildDir = '../build'
+
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+
+subprojects {
+    project.evaluationDependsOn(':app')
+}
+
+// Temporary workaround for AGP 8+ namespace requirement in some third-party plugins
+subprojects { subproject ->
+    subproject.plugins.withId('com.android.library') {
+        try {
+            def hasNamespace = subproject.android.hasProperty('namespace') && subproject.android.namespace
+            if (!hasNamespace) {
+                def manifest = file("${subproject.projectDir}/src/main/AndroidManifest.xml")
+                if (manifest.exists()) {
+                    def text = manifest.getText('UTF-8')
+                    def m = (text =~ /package=\"([^\"]+)\"/)
+                    if (m.find()) {
+                        def pkg = m.group(1)
+                        if (pkg) {
+                            subproject.android.namespace = pkg
+                            logger.lifecycle("[namespace-fix] Set namespace '${pkg}' for module '${subproject.path}'")
+                        }
+                    }
+                }
+            }
+
+            // Force compileSdkVersion for all library modules to avoid Java 9+ compilation issues
+            if (subproject.android.hasProperty('compileSdkVersion')) {
+                subproject.android.compileSdkVersion = 36
+                logger.lifecycle("[compileSdkVersion-fix] Set compileSdkVersion to 36 for module '${subproject.path}'")
+            }
+            
+            // Force targetSdkVersion for all library modules
+            if (subproject.android.hasProperty('defaultConfig')) {
+                if (subproject.android.defaultConfig.hasProperty('targetSdkVersion')) {
+                    subproject.android.defaultConfig.targetSdkVersion = 36
+                }
+            }
+            
+
+            // Align Kotlin and Java targets for library modules to avoid JVM target mismatch
+            if (subproject.hasProperty('kotlin')) {
+                subproject.tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach { t ->
+                    t.kotlinOptions.jvmTarget = '17'
+                }
+            }
+            // Prefer setting on the Android extension so Kotlin validation sees matching values
+            if (subproject.android.hasProperty('compileOptions')) {
+                subproject.android.compileOptions.sourceCompatibility = JavaVersion.VERSION_17
+                subproject.android.compileOptions.targetCompatibility = JavaVersion.VERSION_17
+            } else {
+                subproject.tasks.withType(JavaCompile).configureEach { t ->
+                    t.sourceCompatibility = JavaVersion.VERSION_17
+                    t.targetCompatibility = JavaVersion.VERSION_17
+                }
+            }
+        } catch (ignored) {
+            // best-effort only; ignore if structure differs
+        }
+    }
+}
+
+// For modules that compile Kotlin with JVM 17 (e.g., social_share), align Java compilation to 17 to avoid mismatch
+subprojects { subproject ->
+    if (subproject.name == 'social_share') {
+        try {
+            subproject.tasks.withType(JavaCompile).configureEach { t ->
+                t.sourceCompatibility = JavaVersion.VERSION_17
+                t.targetCompatibility = JavaVersion.VERSION_17
+            }
+            // Force compileSdkVersion for social_share plugin
+            if (subproject.hasProperty('android')) {
+                subproject.android.compileSdkVersion = 36
+            }
+        } catch (ignored) {}
+    }
+    
+    // Fix for device_apps plugin lStar attribute issue
+    if (subproject.name == 'device_apps') {
+        subproject.afterEvaluate {
+            try {
+                if (subproject.hasProperty('android')) {
+                    subproject.android.compileSdkVersion = 36
+                    if (subproject.android.hasProperty('defaultConfig')) {
+                        subproject.android.defaultConfig.targetSdkVersion = 36
+                    }
+                    // Add Material library as dependency
+                    subproject.dependencies {
+                        implementation 'com.google.android.material:material:1.12.0'
+                    }
+                }
+            } catch (ignored) {}
+        }
+    }
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

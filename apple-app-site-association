@@ -1,0 +1,26 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "SFS8BC64P2.in.bestmart.app"
+        ],
+        "components": [
+          {
+            "/": "/referral",
+            "comment": "Matches referral links with query parameters like /referral?code=CODE123"
+          },
+          {
+            "/": "/referral/*",
+            "comment": "Matches referral links with path like /referral/CODE123"
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "SFS8BC64P2.in.bestmart.app"
+    ]
+  }
+}

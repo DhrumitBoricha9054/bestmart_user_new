@@ -1,0 +1,2 @@
+/Users/harmis/ShivaniSavsani/Flutter/Project/bestmart-activeecommerce_2023/android/app/.cxx/RelWithDebInfo/2g615c40/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/harmis/ShivaniSavsani/Flutter/Project/bestmart-activeecommerce_2023/android/app/.cxx/RelWithDebInfo/2g615c40/armeabi-v7a/CMakeFiles/rebuild_cache.dir

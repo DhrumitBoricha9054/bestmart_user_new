@@ -1,0 +1,36 @@
+import 'package:flutter/material.dart';
+
+import '../my_theme.dart';
+
+class SubmitBtn {
+  static Widget show(
+      {EdgeInsetsGeometry padding = EdgeInsets.zero,
+      Color borderColor = const Color.fromRGBO(255, 255, 255, 0.0),
+      double elevation = 0.0,
+      Alignment alignment = Alignment.centerLeft,
+      Color backgroundColor = MyTheme.accent_color_one,
+      required Function onTap,
+      double height = 0.0,
+      double width = 0.0,
+      double radius = 0.0,
+      Widget child = const Text("")}) {
+    return ElevatedButton(
+      style: ElevatedButton.styleFrom(
+        backgroundColor: backgroundColor,
+        elevation: elevation,
+        padding: padding,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(radius),
+          side: BorderSide(color: borderColor),
+        ),
+      ),
+      onPressed: onTap(),
+      child: Container(
+        height: height,
+        width: width,
+        alignment: alignment,
+        child: child,
+      ),
+    );
+  }
+}

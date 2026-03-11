@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "in.co.bestone",
+      "sha256_cert_fingerprints": [
+        "E3:67:27:A6:AC:E9:79:71:0D:15:12:58:2F:0E:86:1A:53:F4:CF:ED:78:53:A1:3F:0D:5C:2B:AA:85"
+      ]
+    }
+  }
+]

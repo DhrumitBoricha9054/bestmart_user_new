@@ -1,0 +1,618 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3dee633b-11e3-415c-8a26-0c4a7f2c1fa3" name="Changes" comment="Final Target Version 35 Done 15_09_25 VB.">
+      <change afterPath="$PROJECT_DIR$/APPLE_TEAM_ID_UPDATE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/APP_LINKS_IMPLEMENTATION.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DEEP_LINKING_PRODUCTION_FIX.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PREMIUM_FEATURES_REMOVAL_GUIDE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/REFERRAL_SYSTEM_FIX.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/android/.kotlin/errors/errors-1758264657997.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/android/.kotlin/errors/errors-1762777783705.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/android/.kotlin/errors/errors-1762777783754.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/android/.kotlin/errors/errors-1762777783799.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/android/.kotlin/errors/errors-1762778631974.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/android/.kotlin/errors/errors-1762778632203.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/android/.kotlin/errors/errors-1762778632258.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/android/app/src/main/res/drawable-v21/launch_background.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/android/app/src/main/res/values-night/styles.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/apple-app-site-association" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assetlinks.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/Offers.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/Refer.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/ic_location_info.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/rewards.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/Flutter/ephemeral/flutter_lldb_helper.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/Flutter/ephemeral/flutter_lldbinit" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/.last_build_id" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/AppAuth-AppAuthCore_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/AppAuth.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/BoringSSL-GRPC-openssl_grpc.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/BoringSSL-GRPC.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FBAEMKit.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FBSDKCoreKit.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FBSDKCoreKit_Basics.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FBSDKLoginKit.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/Firebase.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseAppCheckInterop.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseCore-FirebaseCore_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseCore.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseCoreExtension-FirebaseCoreExtension_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseCoreExtension.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseCoreInternal-FirebaseCoreInternal_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseCoreInternal.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseFirestore-FirebaseFirestore_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseFirestore.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseFirestoreInternal-FirebaseFirestoreInternal_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseFirestoreInternal.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseInstallations-FirebaseInstallations_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseInstallations.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseMessaging-FirebaseMessaging_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseMessaging.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/FirebaseSharedSwift.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/Flutter.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/GTMAppAuth-GTMAppAuth_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/GTMAppAuth.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/GTMSessionFetcher-GTMSessionFetcher_Core_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/GTMSessionFetcher-GTMSessionFetcher_Full_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/GTMSessionFetcher.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/Google-Maps-iOS-Utils.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/GoogleDataTransport-GoogleDataTransport_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/GoogleDataTransport.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/GoogleMaps-GoogleMapsResources.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/GoogleMaps.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/GoogleSignIn-GoogleSignIn.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/GoogleSignIn.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/GoogleUtilities-GoogleUtilities_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/GoogleUtilities.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/PhoneNumberKit-PhoneNumberKitPrivacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/PhoneNumberKit.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/Pods-Runner.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/PromisesObjC-FBLPromises_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/PromisesObjC.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/abseil-xcprivacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/abseil.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/cloud_firestore.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/connectivity_plus-connectivity_plus_privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/connectivity_plus.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/device_info_plus-device_info_plus_privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/device_info_plus.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/firebase_core.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/firebase_messaging-firebase_messaging_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/firebase_messaging.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/flutter_downloader-FlutterDownloaderDatabase.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/flutter_downloader.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/flutter_facebook_auth.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/flutter_keyboard_visibility.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/flutter_local_notifications-flutter_local_notifications_privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/flutter_local_notifications.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/flutter_secure_storage-flutter_secure_storage.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/flutter_secure_storage.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/gRPC-C++-gRPCCertificates-Cpp.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/gRPC-C++-grpcpp.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/gRPC-C++.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/gRPC-Core-grpc.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/gRPC-Core.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/geocoding_ios-geocoding_ios_privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/geocoding_ios.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/geolocator_apple-geolocator_apple_privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/geolocator_apple.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/google_maps_flutter_ios-google_maps_flutter_ios_privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/google_maps_flutter_ios.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/google_sign_in_ios-google_sign_in_ios_privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/google_sign_in_ios.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/image_picker_ios-image_picker_ios_privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/image_picker_ios.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/leveldb-library-leveldb_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/leveldb-library.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/libphonenumber_plugin.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/nanopb-nanopb_Privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/nanopb.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/package_info.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/package_info_plus.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/path_provider_foundation-path_provider_foundation_privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/path_provider_foundation.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/permission_handler_apple-permission_handler_apple_privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/permission_handler_apple.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/pointer_interceptor_ios-pointer_interceptor_ios_privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/pointer_interceptor_ios.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/shared_preferences_foundation-shared_preferences_foundation_privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/shared_preferences_foundation.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/sign_in_with_apple.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/social_share.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/sqflite-sqflite_darwin_privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/sqflite.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/twitter_login.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/url_launcher_ios-url_launcher_ios_privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/url_launcher_ios.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/webview_flutter_wkwebview-webview_flutter_wkwebview_privacy.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ios/build/ios/Pods.build/Release-iphonesimulator/webview_flutter_wkwebview.build/dgph" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/data_model/referral_data_model.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/data_model/referral_data_model.g.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/l10n/app_localizations.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/l10n/app_localizations_ar.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/l10n/app_localizations_en.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/l10n/app_localizations_fr.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/screens/become_seller_address.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/screens/location_info.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/services/referral_service.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/widgets/app_update_dialog.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_referral_flow.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/bestmart-activeecommerce_2023.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/bestmart-activeecommerce_2023.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/app/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/app/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/app/src/main/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/android/app/src/main/AndroidManifest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/gradle.properties" beforeDir="false" afterPath="$PROJECT_DIR$/android/gradle.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/settings.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/Flutter/AppFrameworkInfo.plist" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Flutter/AppFrameworkInfo.plist" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/Runner.xcodeproj/project.pbxproj" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Runner.xcodeproj/project.pbxproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/Runner/Info.plist" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Runner/Info.plist" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/custom/common_functions.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/custom/common_functions.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/custom/lang_text.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/custom/lang_text.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data_model/best_seller_list_by_category_response.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data_model/best_seller_list_by_category_response.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data_model/best_seller_master.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data_model/best_seller_master.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data_model/customer_package_response.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data_model/customer_package_response.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data_model/get_search_details.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data_model/get_search_details.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data_model/inquiry_list_master.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data_model/inquiry_list_master.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/fresh_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/fresh_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/helpers/common_utils.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/helpers/common_utils.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/main.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/phone_pe_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/phone_pe_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/repositories/inquiry_repository.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/repositories/inquiry_repository.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/repositories/product_repository.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/repositories/product_repository.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/repositories/referral_repositories.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/repositories/referral_repositories.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/repositories/review_repositories.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/repositories/review_repositories.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/address.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/address.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/auction_products.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/auction_products.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/become_seller.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/become_seller.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/brand_products.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/brand_products.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/cart.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/cart.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/category_list.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/category_list.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/category_products.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/category_products.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/change_language.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/change_language.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/chat.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/chat.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/chat_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/chat_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/check_affialite_availibility.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/check_affialite_availibility.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/checkout.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/checkout.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/classified_ads/classified_ads.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/classified_ads/classified_ads.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/classified_ads/classified_product_details.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/classified_ads/classified_product_details.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/club_point.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/club_point.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/commission_history.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/commission_history.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/contact_list_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/contact_list_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/demo_url_view.dart" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/digital_product/digital_product_details.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/digital_product/digital_product_details.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/digital_product/digital_products.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/digital_product/digital_products.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/digital_product/purchased_digital_produts.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/digital_product/purchased_digital_produts.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/filter.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/filter.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/flash_deal_list.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/flash_deal_list.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/flash_deal_products.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/flash_deal_products.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/home.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/home.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/inquiry_list.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/inquiry_list.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/login.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/login.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/main.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/map_location.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/map_location.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/messenger_list.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/messenger_list.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/new_seller_details/new_seller_details.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/new_seller_details/new_seller_details.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/offline_payment_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/offline_payment_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/order_details.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/order_details.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/order_list.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/order_list.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/otp.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/otp.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/package/packages.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/package/packages.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/password_forget.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/password_forget.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/password_otp.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/password_otp.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/payment_method_screen/bkash_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/payment_method_screen/bkash_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/payment_method_screen/iyzico_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/payment_method_screen/iyzico_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/payment_method_screen/nagad_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/payment_method_screen/nagad_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/payment_method_screen/offline_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/payment_method_screen/offline_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/payment_method_screen/paypal_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/payment_method_screen/paypal_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/payment_method_screen/paystack_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/payment_method_screen/paystack_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/payment_method_screen/paytm_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/payment_method_screen/paytm_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/payment_method_screen/razorpay_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/payment_method_screen/razorpay_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/payment_method_screen/sslcommerz_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/payment_method_screen/sslcommerz_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/payment_method_screen/stripe_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/payment_method_screen/stripe_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/product_details.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/product_details.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/product_reviews.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/product_reviews.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/profile.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/profile.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/profile_edit.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/profile_edit.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/purchase_history.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/purchase_history.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/recharge_wallet.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/recharge_wallet.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/referrals_contact_no_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/referrals_contact_no_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/refund_request.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/refund_request.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/registration.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/registration.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/search_pincodes_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/search_pincodes_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/seller_card.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/seller_card.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/seller_details.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/seller_details.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/seller_product_details.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/seller_product_details.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/seller_products.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/seller_products.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/send_inquiry.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/send_inquiry.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/send_inquiry_shop.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/send_inquiry_shop.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/shg_register_member/shg_register_member_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/shg_register_member/shg_register_member_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/shipping_info.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/shipping_info.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/splash_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/splash_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/todays_deal_products.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/todays_deal_products.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/top_selling_products.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/top_selling_products.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/wallet.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/wallet.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/whole_sale_products.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/whole_sale_products.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/screens/wishlist.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/screens/wishlist.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/search_filter.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/search_filter.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/ui_elements/mini_product_card.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/ui_elements/mini_product_card.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/ui_elements/product_card.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/ui_elements/product_card.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/ui_sections/drawer.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/ui_sections/drawer.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/utils/dynamic_link_view.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/utils/dynamic_link_view.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.yaml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dart File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="2iMuEHm6DKKxJyRrISfCCqAPr7Q" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Flutter.check_out_page.dart.executor&quot;: &quot;Run&quot;,
+    &quot;Flutter.demo.dart.executor&quot;: &quot;Run&quot;,
+    &quot;Flutter.main.dart.executor&quot;: &quot;Run&quot;,
+    &quot;Flutter.phone_pe_demo.dart.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;io.flutter.reload.alreadyRun&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/harmis/Flutter_New_2025/All_New_Project_2025_VB/Harsh work/bestmart&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;flutter.settings&quot;,
+    &quot;show.migrate.to.gradle.popup&quot;: &quot;false&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/assets" />
+      <recent name="$PROJECT_DIR$/android/app/src/main/res" />
+      <recent name="$PROJECT_DIR$/ios/Runner" />
+      <recent name="$PROJECT_DIR$/lib/helpers" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/assets" />
+      <recent name="$PROJECT_DIR$/android" />
+      <recent name="$PROJECT_DIR$/android/app" />
+      <recent name="$PROJECT_DIR$/android/app/src/main" />
+      <recent name="$PROJECT_DIR$/android/app/src/main/res/drawable" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Flutter.main.dart">
+    <configuration name="check_out_page.dart" type="FlutterRunConfigurationType" factoryName="Flutter" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/lib/screens/phone_pe_demo/check_out_page.dart" />
+      <method v="2" />
+    </configuration>
+    <configuration name="demo.dart" type="FlutterRunConfigurationType" factoryName="Flutter" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/lib/screens/package/demo.dart" />
+      <method v="2" />
+    </configuration>
+    <configuration name="fresh_page.dart" type="FlutterRunConfigurationType" factoryName="Flutter" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/lib/fresh_page.dart" />
+      <method v="2" />
+    </configuration>
+    <configuration name="main.dart" type="FlutterRunConfigurationType" factoryName="Flutter">
+      <option name="filePath" value="$PROJECT_DIR$/lib/main.dart" />
+      <method v="2" />
+    </configuration>
+    <configuration name="phone_pe_demo.dart" type="FlutterRunConfigurationType" factoryName="Flutter" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/lib/screens/phone_pe_demo.dart" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Flutter.check_out_page.dart" />
+        <item itemvalue="Flutter.phone_pe_demo.dart" />
+        <item itemvalue="Flutter.demo.dart" />
+        <item itemvalue="Flutter.fresh_page.dart" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="SwiftWorkspaceSettings">
+    <option name="detectedToolchain" value="true" />
+    <option name="toolchainPathValue" value="/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3dee633b-11e3-415c-8a26-0c4a7f2c1fa3" name="Changes" comment="" />
+      <created>1719312653445</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1719312653445</updated>
+    </task>
+    <task id="LOCAL-00001" summary="hd not working code to solve error 26 jun">
+      <option name="closed" value="true" />
+      <created>1719396846798</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1719396846798</updated>
+    </task>
+    <task id="LOCAL-00002" summary="review add &amp; edit hd 17 jul 24">
+      <option name="closed" value="true" />
+      <created>1721214035626</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1721214035626</updated>
+    </task>
+    <task id="LOCAL-00003" summary=" hd 25 jul 24">
+      <option name="closed" value="true" />
+      <created>1721902240557</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1721902240558</updated>
+    </task>
+    <task id="LOCAL-00004" summary=" hd 31 jul 24">
+      <option name="closed" value="true" />
+      <created>1722418439388</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1722418439388</updated>
+    </task>
+    <task id="LOCAL-00005" summary="sendInquiryApi call working  hd 31 jul 24">
+      <option name="closed" value="true" />
+      <created>1722433119191</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1722433119191</updated>
+    </task>
+    <task id="LOCAL-00006" summary=" hd 1 aug 24">
+      <option name="closed" value="true" />
+      <created>1722518377600</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1722518377600</updated>
+    </task>
+    <task id="LOCAL-00007" summary=" hd at 11:22AM 2 aug 24">
+      <option name="closed" value="true" />
+      <created>1722577955285</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1722577955285</updated>
+    </task>
+    <task id="LOCAL-00008" summary=" hd at 7 aug 24">
+      <option name="closed" value="true" />
+      <created>1723016549427</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1723016549428</updated>
+    </task>
+    <task id="LOCAL-00009" summary=" hd at 8 aug 24">
+      <option name="closed" value="true" />
+      <created>1723119019025</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1723119019025</updated>
+    </task>
+    <task id="LOCAL-00010" summary=" hd at 9 aug 24">
+      <option name="closed" value="true" />
+      <created>1723207708680</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1723207708680</updated>
+    </task>
+    <task id="LOCAL-00011" summary="vb 23 Oct 24">
+      <option name="closed" value="true" />
+      <created>1729658266065</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1729658266068</updated>
+    </task>
+    <task id="LOCAL-00012" summary="vb Referral Task 29 Oct 24">
+      <option name="closed" value="true" />
+      <created>1730195505212</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1730195505214</updated>
+    </task>
+    <task id="LOCAL-00013" summary="Final Target Version 35 Done 15_09_25 VB.">
+      <option name="closed" value="true" />
+      <created>1757934357715</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1757934357715</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.History.Properties">
+    <option name="COLUMN_ID_ORDER">
+      <list>
+        <option value="Default.Root" />
+        <option value="Default.Author" />
+        <option value="Default.Date" />
+        <option value="Default.Subject" />
+      </list>
+    </option>
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value="hd not working code to solve error 26 jun" />
+    <MESSAGE value="review add &amp; edit hd 17 jul 24" />
+    <MESSAGE value=" hd 25 jul 24" />
+    <MESSAGE value=" hd 31 jul 24" />
+    <MESSAGE value="sendInquiryApi call working  hd 31 jul 24" />
+    <MESSAGE value=" hd 1 aug 24" />
+    <MESSAGE value=" hd at 11:22AM 2 aug 24" />
+    <MESSAGE value=" hd at 7 aug 24" />
+    <MESSAGE value=" hd at 8 aug 24" />
+    <MESSAGE value=" hd at 9 aug 24" />
+    <MESSAGE value="vb 23 Oct 24" />
+    <MESSAGE value="vb Referral Task 29 Oct 24" />
+    <MESSAGE value="Final Target Version 35 Done 15_09_25 VB." />
+    <option name="LAST_COMMIT_MESSAGE" value="Final Target Version 35 Done 15_09_25 VB." />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/product_reviews.dart</url>
+          <line>504</line>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/contact_list_view.dart</url>
+          <line>15</line>
+          <option name="timeStamp" value="10" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>2605</line>
+          <option name="timeStamp" value="16" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>2606</line>
+          <option name="timeStamp" value="17" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>2607</line>
+          <option name="timeStamp" value="18" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>2608</line>
+          <option name="timeStamp" value="19" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>2609</line>
+          <option name="timeStamp" value="20" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>2610</line>
+          <option name="timeStamp" value="21" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>2611</line>
+          <option name="timeStamp" value="22" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>2612</line>
+          <option name="timeStamp" value="23" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>2613</line>
+          <option name="timeStamp" value="24" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>2614</line>
+          <option name="timeStamp" value="25" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>2615</line>
+          <option name="timeStamp" value="26" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>2616</line>
+          <option name="timeStamp" value="27" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>2617</line>
+          <option name="timeStamp" value="28" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>1245</line>
+          <option name="timeStamp" value="29" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>1246</line>
+          <option name="timeStamp" value="30" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>1247</line>
+          <option name="timeStamp" value="31" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>1248</line>
+          <option name="timeStamp" value="32" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="Dart">
+          <url>file://$PROJECT_DIR$/lib/screens/filter.dart</url>
+          <line>1244</line>
+          <option name="timeStamp" value="33" />
+        </line-breakpoint>
+      </breakpoints>
+      <default-breakpoints>
+        <breakpoint type="dart-exception" />
+      </default-breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
